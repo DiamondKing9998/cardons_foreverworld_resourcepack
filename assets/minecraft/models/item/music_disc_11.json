@@ -1,0 +1,188 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "item/music_disc_11"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "custom_model_data": 1
+            },
+            "model": "infinite_music_discs:item/music_disc_fivehundredchunks"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 2
+            },
+            "model": "infinite_music_discs:item/music_disc_villagernewsthemesong"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 3
+            },
+            "model": "infinite_music_discs:item/music_disc_whatsinmybigsack"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 4
+            },
+            "model": "infinite_music_discs:item/music_disc_awindowtothepast"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 5
+            },
+            "model": "infinite_music_discs:item/music_disc_concerninghobbits"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 6
+            },
+            "model": "infinite_music_discs:item/music_disc_duelofthefates"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 7
+            },
+            "model": "infinite_music_discs:item/music_disc_dumbledoresarmy"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 8
+            },
+            "model": "infinite_music_discs:item/music_disc_hesapirate"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 9
+            },
+            "model": "infinite_music_discs:item/music_disc_romanticflight"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 10
+            },
+            "model": "infinite_music_discs:item/music_disc_shulk"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 11
+            },
+            "model": "infinite_music_discs:item/music_disc_testdrive"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 12
+            },
+            "model": "infinite_music_discs:item/music_disc_thebattlenarnia"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 13
+            },
+            "model": "infinite_music_discs:item/music_disc_thebridgeofkhazaddum"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 14
+            },
+            "model": "infinite_music_discs:item/music_disc_theshire"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 15
+            },
+            "model": "infinite_music_discs:item/music_disc_topgunmaverickepicorchestra"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 16
+            },
+            "model": "infinite_music_discs:item/music_disc_amazeamazeamaze"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 17
+            },
+            "model": "infinite_music_discs:item/music_disc_believeinthehailmary"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 18
+            },
+            "model": "infinite_music_discs:item/music_disc_cornfieldchase"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 19
+            },
+            "model": "infinite_music_discs:item/music_disc_nf_fear"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 20
+            },
+            "model": "infinite_music_discs:item/music_disc_nf_hope"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 21
+            },
+            "model": "infinite_music_discs:item/music_disc_notimeforcaution"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 22
+            },
+            "model": "infinite_music_discs:item/music_disc_patapata"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 23
+            },
+            "model": "infinite_music_discs:item/music_disc_spiderman2pizzatheme"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 24
+            },
+            "model": "infinite_music_discs:item/music_disc_tauamoeba"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 25
+            },
+            "model": "infinite_music_discs:item/music_disc_thisisberk"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 26
+            },
+            "model": "infinite_music_discs:item/music_disc_timegofishing"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 27
+            },
+            "model": "infinite_music_discs:item/music_disc_whitevoid_dimensionaldoors"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 28
+            },
+            "model": "infinite_music_discs:item/music_disc_youwereloved_burial"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 29
+            },
+            "model": "infinite_music_discs:item/music_disc_isawmyself"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 30
+            },
+            "model": "infinite_music_discs:item/music_disc_thelonelyfox"
+        }
+    ]
+}

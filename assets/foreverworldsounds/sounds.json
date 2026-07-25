@@ -1,0 +1,80 @@
+{
+  "anthems.rl_allineed": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_allineed",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_cities": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_cities",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_crabrave": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_crabrave",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_disconnected": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_disconnected",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_drxk_rave": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_drxk-rave",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_flipreset": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_flipreset",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_throwbackanthem": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_throwbackanthem",
+        "stream": true
+      }
+    ]
+  },
+  "anthems.rl_wespeakchinese": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rl_arena:anthems/rl_wespeakchinese",
+        "stream": true
+      }
+    ]
+  },
+  "goal_scored": {
+    "category": "master",
+    "sounds": [
+      "rl_arena:goal_scored"
+    ]
+  }
+}

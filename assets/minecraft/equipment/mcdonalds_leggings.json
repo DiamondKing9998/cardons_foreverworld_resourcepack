@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mcdonalds_armor_layer_1"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mcdonalds_armor_layer_2"
+      }
+    ]
+  }
+}
